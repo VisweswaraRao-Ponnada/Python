@@ -1,0 +1,13 @@
+"""
+4
+1 2
+3 4
+5 4
+4 6
+"""
+
+t = int(input())
+
+while t > 0:
+    # Your code here
+    t -= 1
