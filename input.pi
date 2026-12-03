@@ -11,3 +11,26 @@ t = int(input())
 while t > 0:
     # Your code here
     t -= 1
+
+# cook your dish here
+t=int(input())
+while t>0:
+ x,y=map(int, input().split())
+ add=int(x+y) 
+ first1=int(500-x*2) 
+ sec1=int(1000-add*4) 
+ 
+ result1=first1+sec1
+
+
+ first2=int(1000-y*4) 
+ sec2=int(500-add*2) 
+ result2=first2+sec2
+ 
+ if result1>result2:
+     print(result1)
+ else:
+    print(result2)
+ 
+
+ t-=1
